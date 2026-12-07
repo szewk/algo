@@ -10,6 +10,7 @@ layout: default
   MathJax = {
     tex: {
       inlineMath: [['$', '$']]
+      displayMath: [['$$', '$$']]
     }
   };
 </script>
